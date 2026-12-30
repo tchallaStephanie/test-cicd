@@ -1,0 +1,15 @@
+{"level":30,"time":1797980205344,"pid":72371,"hostname":"malikkondi-Latitude-5540","msg":"Server started on : http://127.0.0.1:3000/"}
+{"level":30,"time":1797980533652,"pid":72830,"hostname":"malikkondi-Latitude-5540","msg":"Server started on : http://127.0.0.1:3000/"}
+{"level":30,"time":1797980726930,"pid":73163,"hostname":"malikkondi-Latitude-5540","msg":"Server started on : http://127.0.0.1:3000/"}
+{"level":30,"time":1797981174619,"pid":73749,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.0:3000"}
+{"level":30,"time":1797981183287,"pid":73875,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.0:3000"}
+{"level":30,"time":1797981251445,"pid":74529,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.0:3000"}
+{"level":30,"time":1797981301124,"pid":74770,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.1:3001"}
+{"level":30,"time":1797981315172,"pid":74916,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.0:3001"}
+{"level":30,"time":1797981323223,"pid":75045,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.0:3000"}
+{"level":30,"time":1797984340899,"pid":84276,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.0:3000"}
+{"level":30,"time":1797984462501,"pid":84961,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.0:3000"}
+{"level":30,"time":1798014920468,"pid":132092,"hostname":"malikkondi-Latitude-5540","msg":"Serveur démarré sur http://0.0.0.0:3000"}
+{"level":40,"time":1798015677362,"pid":132092,"hostname":"malikkondi-Latitude-5540","req":{"id":1,"method":"POST","url":"/books4","query":{},"params":{},"headers":{"accept":"*/*","content-type":"application/json","user-agent":"Flashpost","content-length":"26","accept-encoding":"gzip, compress, deflate, br","host":"127.0.0.1:3000","connection":"close"},"remoteAddress":"127.0.0.1","remotePort":53816},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","content-security-policy":"default-src 'none'","x-content-type-options":"nosniff","content-type":"text/html; charset=utf-8","content-length":146}},"responseTime":2,"msg":"request completed"}
+{"level":40,"time":1798015680247,"pid":132092,"hostname":"malikkondi-Latitude-5540","req":{"id":2,"method":"POST","url":"/books","query":{},"params":{},"headers":{"accept":"*/*","content-type":"application/json","user-agent":"Flashpost","content-length":"26","accept-encoding":"gzip, compress, deflate, br","host":"127.0.0.1:3000","connection":"close"},"remoteAddress":"127.0.0.1","remotePort":53818},"res":{"statusCode":422,"headers":{"x-powered-by":"Express","content-type":"application/json; charset=utf-8","content-length":"334","etag":"W/\"14e-yjoM8eQnN0PHJAGN53ptcN3XQZ0\""}},"responseTime":13,"msg":"request completed"}
+{"level":30,"time":1798630319350,"pid":20455,"hostname":"stephe-HP-EliteBook-840-G5","msg":"Serveur démarré sur http://0.0.0.0:3000"}
