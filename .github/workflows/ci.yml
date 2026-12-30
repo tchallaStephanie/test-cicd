@@ -42,5 +42,8 @@ jobs:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_TOKEN }}
 
-      - name: 4.Pousser l'image sur Docker Hub
+      - name: 4-Construire l'image
+        run: docker build -t stephanietchalla/test-cicd:v1 .
+
+      - name: 5-Pousser l'image sur Docker Hub
         run: docker push stephanietchalla/test-cicd:v1
