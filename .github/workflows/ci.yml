@@ -31,4 +31,8 @@ jobs:
       - uses: actions/checkout@v7
  
       - name: Valider le Dockerfile
-        run: docker build --check .    
+        run: docker build --check . 
+
+      
+      - name: Valider le fichier Compose
+        run: docker compose config --quiet     
