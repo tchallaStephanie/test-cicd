@@ -30,9 +30,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
  
-      - name: Valider le Dockerfile
+      - name: 1-Valider le Dockerfile
         run: docker build --check . 
 
       
-      - name: Valider le fichier Compose
+      - name: 2-Valider le fichier Compose
         run: docker compose config --quiet     
