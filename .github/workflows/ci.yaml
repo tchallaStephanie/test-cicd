@@ -20,10 +20,10 @@ jobs:
           node-version: '20'
           cache: pnpm
 
-      - name: Install pnpm
+      - name: Enable corepack and set pnpm
         run: |
-          npm install -g pnpm
-          echo "$HOME/.npm-global/bin" >> $GITHUB_PATH
+          corepack enable
+          corepack prepare pnpm@latest --package pnpm.cjs
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
