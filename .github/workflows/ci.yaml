@@ -20,8 +20,8 @@ jobs:
           node-version: '20'
           cache: pnpm
 
-      - name: Install pnpm globally
-        run: npm install -g pnpm
+      - name: Get pnpm installer
+        uses: pnpm/actions@v4
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
