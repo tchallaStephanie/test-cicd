@@ -8,12 +8,12 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - uses: actions/checkout@v7
-      - name: Set up Node.js
+      - name: Installation de Node.js
         uses: actions/setup-node@v7
-      #   with:
-      #     node-version: '24'
-      #     cache: 'pnpm'
-      # - name: Install dependencies
-      #   run: pnpm install --frozen-lockfile
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
       # - name: Run tests
       #   run: pnpm test      
