@@ -8,14 +8,27 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - uses: actions/checkout@v7
+
       - name: Installation de pnpm
         run: npm install -g pnpm@10
+
       - name: Installation de Node.js
         uses: actions/setup-node@v7
-        # with:
-        #   node-version: '24'
-        #   cache: 'pnpm'
+        
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+ 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
-      # - name: Run tests
-      #   run: pnpm test
+      - name: Run tests
+        run: pnpm test
+
+  # docker:
+  #   needs: build              
+  #   runs-on: ubuntu-latest    
+  #   steps:
+  #     - uses: actions/checkout@v7
+ 
+  #     - name: Valider le Dockerfile
+  #       run: docker build --check .    
