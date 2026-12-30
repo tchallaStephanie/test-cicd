@@ -20,7 +20,7 @@ jobs:
           node-version: '20'
           cache: pnpm
 
-      - name: Enable corepack and set pnpm
+      - name: Enable corepack and install pnpm
         run: |
           corepack enable
           corepack prepare pnpm@latest --package pnpm.cjs
