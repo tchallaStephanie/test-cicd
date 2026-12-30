@@ -24,11 +24,11 @@ jobs:
       - name: Run tests
         run: pnpm test
 
-  # docker:
-  #   needs: build              
-  #   runs-on: ubuntu-latest    
-  #   steps:
-  #     - uses: actions/checkout@v7
+  docker:
+    needs: build              
+    runs-on: ubuntu-latest    
+    steps:
+      - uses: actions/checkout@v7
  
-  #     - name: Valider le Dockerfile
-  #       run: docker build --check .    
+      - name: Valider le Dockerfile
+        run: docker build --check .    
