@@ -1,7 +1,8 @@
 on:
   push:
-    branches:
-      - main
+    branches: [main, dev]
+  pull_request:
+    branches: [main, dev]
 
 jobs:
   build:
@@ -9,23 +10,24 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Installation de pnpm
+      - name: 1-Installation de pnpm
         run: npm install -g pnpm@10
 
-      - name: Installation de Node.js
+      - name: 2-Installation de Node.js
         uses: actions/setup-node@v7
         
         with:
           node-version: '24'
           cache: 'pnpm'
  
-      - name: Install dependencies
+      - name: 3-Installer les dépendances
         run: pnpm install --frozen-lockfile
-      - name: Run tests
+      - name: 4-Exécuter les tests
         run: pnpm test
 
   docker:
-    needs: build              
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest    
     steps:
       - uses: actions/checkout@v7
