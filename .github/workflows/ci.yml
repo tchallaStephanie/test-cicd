@@ -7,7 +7,7 @@ jobs:
   build:
     runs-on: ubuntu-slim
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       # - name: Set up Node.js
       #   uses: actions/setup-node@v3
       #   with:
